@@ -77,6 +77,7 @@ CREATE TABLE IF NOT EXISTS customers (
 *   [main.py](file:///c:/Users/Lavkush/Desktop/coding/full_stack/thunder-bills/main.py) — Contains the CustomTkinter GUI layout, navigation controller, form validation, event handling, charting logic, and Excel exports.
 *   [database.py](file:///c:/Users/Lavkush/Desktop/coding/full_stack/thunder-bills/database.py) — Contains database connection functions, schema initialization, database CRUD transactions, and statistics queries.
 *   [ThunderBills.spec](file:///c:/Users/Lavkush/Desktop/coding/full_stack/thunder-bills/ThunderBills.spec) — Configuration file for packaging the project into a standalone executable using PyInstaller.
+*   [requirements.txt](file:///c:/Users/Lavkush/Desktop/coding/full_stack/thunder-bills/requirements.txt) — Project dependencies file containing version-locked packages.
 
 ---
 
@@ -107,9 +108,9 @@ Activate the virtual environment:
     ```
 
 ### 4. Install Dependencies
-Install the required packages:
+Install the required packages from `requirements.txt`:
 ```bash
-pip install customtkinter matplotlib tkcalendar openpyxl
+pip install -r requirements.txt
 ```
 
 ---
